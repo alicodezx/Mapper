@@ -1,6 +1,6 @@
 # Mybatis 通用 Mapper 扩展方法
 
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/tk.mybatis/mapper-extra/badge.svg)](https://maven-badges.herokuapp.com/maven-central/tk.mybatis/mapper-extra)
+[![Maven central](https://img.shields.io/maven-central/v/tk.mybatis/mapper-extra)](https://central.sonatype.com/artifact/tk.mybatis/mapper-extra)
 
 ## 扩展方法介绍
 
