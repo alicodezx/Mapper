@@ -1,6 +1,6 @@
 # Mybatis 通用 Mapper 代码生成器
 
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/tk.mybatis/mapper-generator/badge.svg)](https://maven-badges.herokuapp.com/maven-central/tk.mybatis/mapper-generator)
+[![Maven central](https://img.shields.io/maven-central/v/tk.mybatis/mapper-generator)](https://central.sonatype.com/artifact/tk.mybatis/mapper-generator)
 
 整个插件只有很少代码是和通用 Mapper 相关的，并且也没有直接的依赖关系。
 
