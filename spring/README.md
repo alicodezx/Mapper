@@ -1,6 +1,6 @@
 # Mybatis 通用 Mapper 和 Spring 集成
 
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/tk.mybatis/mapper-spring/badge.svg)](https://maven-badges.herokuapp.com/maven-central/tk.mybatis/mapper-spring)
+[![Maven central](https://img.shields.io/maven-central/v/tk.mybatis/mapper-spring)](https://central.sonatype.com/artifact/tk.mybatis/mapper-spring)
 
 ## 依赖
 
