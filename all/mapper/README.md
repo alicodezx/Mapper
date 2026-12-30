@@ -1,6 +1,6 @@
 # Mybatis 通用 Mapper Jar 集成
 
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/tk.mybatis/mapper/badge.svg)](https://maven-badges.herokuapp.com/maven-central/tk.mybatis/mapper)
+[![Maven central](https://img.shields.io/maven-central/v/tk.mybatis/mapper)](https://central.sonatype.com/artifact/tk.mybatis/mapper)
 
 本项目默认集成了 mapper-core, mapper-extra, mapper-generator, mapper-spring, mapper-weekend 项目。
 
