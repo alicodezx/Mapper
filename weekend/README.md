@@ -1,6 +1,6 @@
 # mapper-weekend
 
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/tk.mybatis/mapper-weekend/badge.svg)](https://maven-badges.herokuapp.com/maven-central/tk.mybatis/mapper-weekend)
+[![Maven central](https://img.shields.io/maven-central/v/tk.mybatis/mapper-weekend)](https://central.sonatype.com/artifact/tk.mybatis/mapper-weekend)
 
 作者：[liuyuyu](https://github.com/liuyuyu)
 
