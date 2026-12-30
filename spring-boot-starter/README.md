@@ -1,6 +1,6 @@
 # MyBatis Mapper integration with Spring Boot
 
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/tk.mybatis/mapper-spring-boot-starter/badge.svg)](https://maven-badges.herokuapp.com/maven-central/tk.mybatis/mapper-spring-boot-starter)
+[![Maven central](https://img.shields.io/maven-central/v/tk.mybatis/mapper-spring-boot-starter)](https://central.sonatype.com/artifact/tk.mybatis/mapper-spring-boot-starter)
 
 Mapper-Spring-Boot-Starter 帮助你集成通用 Mapper 到 Spring Boot。
 
